@@ -1,0 +1,70 @@
+# --- Secrets and credentials (never commit) ---
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.age
+*.gpg
+!**/testdata/**/*.pem
+.env
+.env.*
+!.env.example
+secrets/
+credentials*.json
+*.kubeconfig
+id_rsa*
+id_ed25519*
+*.tfvars
+
+# --- Go ---
+/bin/
+/dist/
+*.exe
+*.test
+*.out
+coverage.*
+/vendor/
+go.work
+go.work.sum
+
+# --- Frontend ---
+node_modules/
+/web/dist/
+/web/.vite/
+*.tsbuildinfo
+.eslintcache
+playwright-report/
+test-results/
+
+# --- Packaging / build artifacts ---
+*.deb
+*.rpm
+*.tar.gz
+/build/
+sbom*.json
+*.spdx.json
+
+# --- Local databases and runtime state ---
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# --- Lab / test artifacts ---
+/test/lab/.state/
+*.pcap
+*.pcapng
+
+# --- Editors / OS ---
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# --- Tool-local settings ---
+.claude/settings.local.json
+__pycache__/

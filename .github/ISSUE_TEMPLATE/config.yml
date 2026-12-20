@@ -1,0 +1,3 @@
+blank_issues_enabled: false
+# Security vulnerabilities must NOT be reported as public issues.
+# Use GitHub Private Vulnerability Reporting (if enabled) as described in SECURITY.md.
