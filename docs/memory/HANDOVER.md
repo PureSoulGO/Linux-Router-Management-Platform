@@ -8,7 +8,7 @@
 
 ## 2026-12-20 – Abschluss Phase 0 (Claude Code)
 
-**Branch:** `claude/sleepy-planck-qkj03a` (lokaler Commit, **nicht gepusht**, Push nur nach Freigabe)
+**Branch:** `claude/sleepy-planck-qkj03a`, nach Freigabe des Projektinhabers am 2026-12-20 in das private Repository gepusht. Kein Pull Request.
 **Ergebnis:** Alle Phase-0-Dokumente sind erstellt und geprüft. Phase 0 wartet auf die Freigabe **G-0**.
 **Wichtig für die nächste Sitzung:** **Nicht mit Phase 1 beginnen**, solange der Projektinhaber G-0 nicht ausdrücklich erteilt hat.
 
@@ -28,7 +28,7 @@ Der Repository-Root entspricht dem im Auftrag genannten `router-platform/` (C-00
 
 - Kein Code, keine Builds, keine Pakete, keine Software-Tests (Phase 0).
 - Keine Systempakete installiert, keine Netzwerkkonfiguration verändert.
-- Kein `git push`, kein Pull Request, kein öffentliches Repository.
+- Kein Pull Request, kein öffentliches Repository. Der Push des Branches erfolgte erst nach ausdrücklicher Freigabe.
 - Versionsangaben (Kernel, FRR, Distributionen) wurden nur recherchiert und **nicht** auf Zielsystemen verifiziert.
 
 ### Dateiübersicht
@@ -126,6 +126,6 @@ Vollständiges Register: [RISKS.md](RISKS.md) (R-001 bis R-030).
 ### Nächste Schritte
 
 1. **Projektinhaber:** Kernentscheidungen prüfen. ADRs gezielt auf `Accepted` setzen oder Änderungen anfordern. OQ-002, OQ-013 und OQ-014 beantworten. G-0 erteilen oder verweigern.
-2. **Projektinhaber:** Push dieses Branches in das private Repository freigeben. Der Container ist flüchtig, ungepushte Arbeit kann verloren gehen.
+2. **Projektinhaber:** Branch `claude/sleepy-planck-qkj03a` prüfen und bei Bedarf selbst nach `main` übernehmen. Das ist bewusst nicht durch den Agenten erfolgt.
 3. **Nach G-0 (nächster Agent):** Phase 1 mit M-1.1 (T-1.01, T-1.02) beginnen: Go-Modul, Struktur, CI-Gerüst. Vorher [ROADMAP.md, Phase 1](../../ROADMAP.md#phase-1--core-platform) und die freigegebenen ADRs lesen.
 4. **Laufend:** Jede Statusänderung eines ADR im selben Commit in [DECISIONS.md](DECISIONS.md) nachziehen. Diese Übergabe nach jeder Sitzung fortschreiben.

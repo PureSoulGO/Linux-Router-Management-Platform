@@ -53,7 +53,7 @@
 - Kein Code, keine Builds, keine Pakete, keine Tests.
 - Keine verifizierte Distributionskompatibilität.
 - Keine Lizenz.
-- Kein Push und kein Remote-Branch. Die Arbeit liegt als lokaler Commit vor, bis der Projektinhaber einen Push freigibt.
+- Kein Merge nach `main` und kein Pull Request. Die Arbeit liegt auf dem Branch `claude/sleepy-planck-qkj03a`.
 
 ## Nächste Schritte
 
